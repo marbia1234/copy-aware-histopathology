@@ -1,0 +1,17 @@
+tum_size,detector,images,n,n_reference,distinct_nearest,top1_share_%,effective_n
+5,sscd,generated,300,5,4,51.3,2.6
+5,sscd,unseen real,300,5,5,36.3,4.6
+5,dinov2,generated,300,5,4,44.0,2.9
+5,dinov2,unseen real,300,5,5,58.3,3.2
+20,sscd,generated,300,20,12,22.0,7.4
+20,sscd,unseen real,300,20,20,14.7,14.6
+20,dinov2,generated,300,20,10,51.7,3.4
+20,dinov2,unseen real,300,20,20,35.3,10.7
+50,sscd,generated,300,50,18,22.0,8.6
+50,sscd,unseen real,300,50,49,7.3,36.9
+50,dinov2,generated,300,50,11,50.3,3.6
+50,dinov2,unseen real,300,50,47,10.7,31.1
+100,sscd,generated,300,100,26,32.7,11.3
+100,sscd,unseen real,300,100,77,5.7,55.0
+100,dinov2,generated,300,100,24,42.0,8.5
+100,dinov2,unseen real,300,100,72,8.0,50.7

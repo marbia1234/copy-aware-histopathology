@@ -1,0 +1,7 @@
+experiment,description,accuracy_mean,accuracy_std,macro_f1_mean,macro_f1_std,tum_recall_mean,tum_recall_std,tum_f1_mean,tum_f1_std
+E1,Real only,86.31,2.38,88.36,1.73,69.29,5.60,81.22,4.07
+E2,Random flips and rotations,93.05,2.35,93.58,2.05,89.27,3.46,92.97,1.87
+E3,Weighted oversampling,85.43,3.56,87.51,2.51,67.86,9.33,80.15,6.63
+E4,Real + 20 synthetic TUM (unfiltered),89.33,1.14,90.52,0.90,78.43,2.24,86.75,1.51
+E5,Copy-screened synthetic (identical to E4),89.33,1.14,90.52,0.90,78.43,2.24,86.75,1.51
+E6,Copy + class screened synthetic (identical to E4),89.33,1.14,90.52,0.90,78.43,2.24,86.75,1.51

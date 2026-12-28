@@ -1,0 +1,4 @@
+generator,n_synthetic,n_real_reference,fid,kid
+TUM20,300,2864,112.12,0.0900
+TUM50,300,2864,121.72,0.1018
+TUM100,300,2864,131.88,0.1218

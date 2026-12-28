@@ -1,0 +1,58 @@
+{
+  "TUM_SIZE": 50,
+  "TRAIN_CLASSES": [
+    "TUM",
+    "NORM",
+    "STR",
+    "LYM"
+  ],
+  "RUN_NAME": "full_tum50",
+  "RESOLUTION": 512,
+  "LORA_RANK": 16,
+  "LORA_ALPHA": 16,
+  "LEARNING_RATE": 0.0001,
+  "BATCH_SIZE": 4,
+  "MAX_STEPS": 3000,
+  "SAVE_EVERY": 1000,
+  "GRAD_CLIP": 1.0,
+  "SEED": 42,
+  "GEN_PLAN": {
+    "1000": {
+      "TUM": 100
+    },
+    "2000": {
+      "TUM": 100
+    },
+    "3000": {
+      "TUM": 300,
+      "NORM": 50,
+      "STR": 50,
+      "LYM": 50
+    }
+  },
+  "GEN_SEED_BASE": 100000,
+  "INFER_STEPS": 30,
+  "GUIDANCE": 5.0,
+  "FORCE_RETRAIN": false,
+  "MODEL_ID": "stable-diffusion-v1-5/stable-diffusion-v1-5",
+  "CLASSES": [
+    "TUM",
+    "NORM",
+    "STR",
+    "LYM"
+  ],
+  "PROMPTS": {
+    "TUM": "an H&E stained histopathology image of colorectal adenocarcinoma epithelium",
+    "NORM": "an H&E stained histopathology image of normal colon mucosa",
+    "STR": "an H&E stained histopathology image of cancer-associated stroma",
+    "LYM": "an H&E stained histopathology image of lymphocytes"
+  },
+  "DEVICE": "cuda:0",
+  "MANIFEST_FILES": [
+    "nct_train_pool.csv",
+    "nct_val.csv",
+    "train_tum20.csv",
+    "train_tum50.csv",
+    "train_tum100.csv"
+  ]
+}

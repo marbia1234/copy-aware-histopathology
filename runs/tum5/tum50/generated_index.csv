@@ -1,0 +1,651 @@
+file,label,seed,tum_size,ckpt_step,run,prompt,infer_steps,guidance
+generated/step_01000/TUM/tum50_s01000_TUM_100000.png,TUM,100000,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100001.png,TUM,100001,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100002.png,TUM,100002,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100003.png,TUM,100003,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100004.png,TUM,100004,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100005.png,TUM,100005,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100006.png,TUM,100006,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100007.png,TUM,100007,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100008.png,TUM,100008,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100009.png,TUM,100009,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100010.png,TUM,100010,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100011.png,TUM,100011,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100012.png,TUM,100012,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100013.png,TUM,100013,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100014.png,TUM,100014,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100015.png,TUM,100015,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100016.png,TUM,100016,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100017.png,TUM,100017,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100018.png,TUM,100018,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100019.png,TUM,100019,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100020.png,TUM,100020,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100021.png,TUM,100021,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100022.png,TUM,100022,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100023.png,TUM,100023,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100024.png,TUM,100024,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100025.png,TUM,100025,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100026.png,TUM,100026,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100027.png,TUM,100027,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100028.png,TUM,100028,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100029.png,TUM,100029,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100030.png,TUM,100030,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100031.png,TUM,100031,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100032.png,TUM,100032,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100033.png,TUM,100033,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100034.png,TUM,100034,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100035.png,TUM,100035,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100036.png,TUM,100036,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100037.png,TUM,100037,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100038.png,TUM,100038,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100039.png,TUM,100039,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100040.png,TUM,100040,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100041.png,TUM,100041,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100042.png,TUM,100042,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100043.png,TUM,100043,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100044.png,TUM,100044,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100045.png,TUM,100045,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100046.png,TUM,100046,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100047.png,TUM,100047,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100048.png,TUM,100048,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100049.png,TUM,100049,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100050.png,TUM,100050,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100051.png,TUM,100051,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100052.png,TUM,100052,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100053.png,TUM,100053,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100054.png,TUM,100054,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100055.png,TUM,100055,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100056.png,TUM,100056,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100057.png,TUM,100057,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100058.png,TUM,100058,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100059.png,TUM,100059,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100060.png,TUM,100060,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100061.png,TUM,100061,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100062.png,TUM,100062,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100063.png,TUM,100063,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100064.png,TUM,100064,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100065.png,TUM,100065,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100066.png,TUM,100066,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100067.png,TUM,100067,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100068.png,TUM,100068,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100069.png,TUM,100069,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100070.png,TUM,100070,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100071.png,TUM,100071,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100072.png,TUM,100072,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100073.png,TUM,100073,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100074.png,TUM,100074,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100075.png,TUM,100075,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100076.png,TUM,100076,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100077.png,TUM,100077,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100078.png,TUM,100078,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100079.png,TUM,100079,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100080.png,TUM,100080,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100081.png,TUM,100081,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100082.png,TUM,100082,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100083.png,TUM,100083,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100084.png,TUM,100084,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100085.png,TUM,100085,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100086.png,TUM,100086,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100087.png,TUM,100087,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100088.png,TUM,100088,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100089.png,TUM,100089,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100090.png,TUM,100090,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100091.png,TUM,100091,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100092.png,TUM,100092,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100093.png,TUM,100093,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100094.png,TUM,100094,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100095.png,TUM,100095,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100096.png,TUM,100096,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100097.png,TUM,100097,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100098.png,TUM,100098,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_01000/TUM/tum50_s01000_TUM_100099.png,TUM,100099,50,1000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100000.png,TUM,100000,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100001.png,TUM,100001,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100002.png,TUM,100002,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100003.png,TUM,100003,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100004.png,TUM,100004,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100005.png,TUM,100005,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100006.png,TUM,100006,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100007.png,TUM,100007,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100008.png,TUM,100008,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100009.png,TUM,100009,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100010.png,TUM,100010,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100011.png,TUM,100011,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100012.png,TUM,100012,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100013.png,TUM,100013,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100014.png,TUM,100014,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100015.png,TUM,100015,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100016.png,TUM,100016,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100017.png,TUM,100017,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100018.png,TUM,100018,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100019.png,TUM,100019,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100020.png,TUM,100020,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100021.png,TUM,100021,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100022.png,TUM,100022,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100023.png,TUM,100023,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100024.png,TUM,100024,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100025.png,TUM,100025,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100026.png,TUM,100026,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100027.png,TUM,100027,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100028.png,TUM,100028,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100029.png,TUM,100029,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100030.png,TUM,100030,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100031.png,TUM,100031,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100032.png,TUM,100032,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100033.png,TUM,100033,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100034.png,TUM,100034,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100035.png,TUM,100035,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100036.png,TUM,100036,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100037.png,TUM,100037,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100038.png,TUM,100038,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100039.png,TUM,100039,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100040.png,TUM,100040,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100041.png,TUM,100041,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100042.png,TUM,100042,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100043.png,TUM,100043,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100044.png,TUM,100044,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100045.png,TUM,100045,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100046.png,TUM,100046,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100047.png,TUM,100047,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100048.png,TUM,100048,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100049.png,TUM,100049,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100050.png,TUM,100050,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100051.png,TUM,100051,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100052.png,TUM,100052,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100053.png,TUM,100053,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100054.png,TUM,100054,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100055.png,TUM,100055,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100056.png,TUM,100056,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100057.png,TUM,100057,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100058.png,TUM,100058,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100059.png,TUM,100059,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100060.png,TUM,100060,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100061.png,TUM,100061,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100062.png,TUM,100062,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100063.png,TUM,100063,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100064.png,TUM,100064,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100065.png,TUM,100065,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100066.png,TUM,100066,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100067.png,TUM,100067,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100068.png,TUM,100068,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100069.png,TUM,100069,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100070.png,TUM,100070,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100071.png,TUM,100071,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100072.png,TUM,100072,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100073.png,TUM,100073,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100074.png,TUM,100074,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100075.png,TUM,100075,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100076.png,TUM,100076,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100077.png,TUM,100077,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100078.png,TUM,100078,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100079.png,TUM,100079,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100080.png,TUM,100080,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100081.png,TUM,100081,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100082.png,TUM,100082,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100083.png,TUM,100083,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100084.png,TUM,100084,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100085.png,TUM,100085,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100086.png,TUM,100086,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100087.png,TUM,100087,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100088.png,TUM,100088,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100089.png,TUM,100089,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100090.png,TUM,100090,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100091.png,TUM,100091,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100092.png,TUM,100092,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100093.png,TUM,100093,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100094.png,TUM,100094,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100095.png,TUM,100095,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100096.png,TUM,100096,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100097.png,TUM,100097,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100098.png,TUM,100098,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_02000/TUM/tum50_s02000_TUM_100099.png,TUM,100099,50,2000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100000.png,TUM,100000,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100001.png,TUM,100001,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100002.png,TUM,100002,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100003.png,TUM,100003,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100004.png,TUM,100004,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100005.png,TUM,100005,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100006.png,TUM,100006,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100007.png,TUM,100007,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100008.png,TUM,100008,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100009.png,TUM,100009,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100010.png,TUM,100010,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100011.png,TUM,100011,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100012.png,TUM,100012,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100013.png,TUM,100013,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100014.png,TUM,100014,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100015.png,TUM,100015,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100016.png,TUM,100016,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100017.png,TUM,100017,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100018.png,TUM,100018,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100019.png,TUM,100019,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100020.png,TUM,100020,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100021.png,TUM,100021,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100022.png,TUM,100022,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100023.png,TUM,100023,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100024.png,TUM,100024,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100025.png,TUM,100025,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100026.png,TUM,100026,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100027.png,TUM,100027,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100028.png,TUM,100028,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100029.png,TUM,100029,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100030.png,TUM,100030,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100031.png,TUM,100031,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100032.png,TUM,100032,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100033.png,TUM,100033,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100034.png,TUM,100034,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100035.png,TUM,100035,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100036.png,TUM,100036,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100037.png,TUM,100037,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100038.png,TUM,100038,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100039.png,TUM,100039,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100040.png,TUM,100040,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100041.png,TUM,100041,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100042.png,TUM,100042,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100043.png,TUM,100043,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100044.png,TUM,100044,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100045.png,TUM,100045,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100046.png,TUM,100046,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100047.png,TUM,100047,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100048.png,TUM,100048,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100049.png,TUM,100049,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100050.png,TUM,100050,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100051.png,TUM,100051,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100052.png,TUM,100052,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100053.png,TUM,100053,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100054.png,TUM,100054,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100055.png,TUM,100055,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100056.png,TUM,100056,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100057.png,TUM,100057,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100058.png,TUM,100058,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100059.png,TUM,100059,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100060.png,TUM,100060,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100061.png,TUM,100061,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100062.png,TUM,100062,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100063.png,TUM,100063,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100064.png,TUM,100064,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100065.png,TUM,100065,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100066.png,TUM,100066,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100067.png,TUM,100067,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100068.png,TUM,100068,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100069.png,TUM,100069,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100070.png,TUM,100070,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100071.png,TUM,100071,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100072.png,TUM,100072,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100073.png,TUM,100073,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100074.png,TUM,100074,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100075.png,TUM,100075,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100076.png,TUM,100076,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100077.png,TUM,100077,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100078.png,TUM,100078,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100079.png,TUM,100079,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100080.png,TUM,100080,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100081.png,TUM,100081,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100082.png,TUM,100082,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100083.png,TUM,100083,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100084.png,TUM,100084,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100085.png,TUM,100085,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100086.png,TUM,100086,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100087.png,TUM,100087,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100088.png,TUM,100088,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100089.png,TUM,100089,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100090.png,TUM,100090,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100091.png,TUM,100091,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100092.png,TUM,100092,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100093.png,TUM,100093,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100094.png,TUM,100094,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100095.png,TUM,100095,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100096.png,TUM,100096,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100097.png,TUM,100097,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100098.png,TUM,100098,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100099.png,TUM,100099,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100100.png,TUM,100100,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100101.png,TUM,100101,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100102.png,TUM,100102,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100103.png,TUM,100103,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100104.png,TUM,100104,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100105.png,TUM,100105,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100106.png,TUM,100106,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100107.png,TUM,100107,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100108.png,TUM,100108,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100109.png,TUM,100109,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100110.png,TUM,100110,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100111.png,TUM,100111,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100112.png,TUM,100112,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100113.png,TUM,100113,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100114.png,TUM,100114,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100115.png,TUM,100115,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100116.png,TUM,100116,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100117.png,TUM,100117,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100118.png,TUM,100118,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100119.png,TUM,100119,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100120.png,TUM,100120,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100121.png,TUM,100121,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100122.png,TUM,100122,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100123.png,TUM,100123,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100124.png,TUM,100124,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100125.png,TUM,100125,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100126.png,TUM,100126,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100127.png,TUM,100127,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100128.png,TUM,100128,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100129.png,TUM,100129,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100130.png,TUM,100130,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100131.png,TUM,100131,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100132.png,TUM,100132,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100133.png,TUM,100133,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100134.png,TUM,100134,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100135.png,TUM,100135,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100136.png,TUM,100136,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100137.png,TUM,100137,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100138.png,TUM,100138,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100139.png,TUM,100139,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100140.png,TUM,100140,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100141.png,TUM,100141,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100142.png,TUM,100142,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100143.png,TUM,100143,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100144.png,TUM,100144,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100145.png,TUM,100145,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100146.png,TUM,100146,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100147.png,TUM,100147,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100148.png,TUM,100148,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100149.png,TUM,100149,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100150.png,TUM,100150,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100151.png,TUM,100151,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100152.png,TUM,100152,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100153.png,TUM,100153,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100154.png,TUM,100154,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100155.png,TUM,100155,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100156.png,TUM,100156,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100157.png,TUM,100157,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100158.png,TUM,100158,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100159.png,TUM,100159,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100160.png,TUM,100160,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100161.png,TUM,100161,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100162.png,TUM,100162,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100163.png,TUM,100163,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100164.png,TUM,100164,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100165.png,TUM,100165,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100166.png,TUM,100166,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100167.png,TUM,100167,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100168.png,TUM,100168,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100169.png,TUM,100169,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100170.png,TUM,100170,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100171.png,TUM,100171,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100172.png,TUM,100172,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100173.png,TUM,100173,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100174.png,TUM,100174,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100175.png,TUM,100175,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100176.png,TUM,100176,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100177.png,TUM,100177,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100178.png,TUM,100178,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100179.png,TUM,100179,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100180.png,TUM,100180,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100181.png,TUM,100181,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100182.png,TUM,100182,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100183.png,TUM,100183,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100184.png,TUM,100184,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100185.png,TUM,100185,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100186.png,TUM,100186,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100187.png,TUM,100187,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100188.png,TUM,100188,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100189.png,TUM,100189,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100190.png,TUM,100190,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100191.png,TUM,100191,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100192.png,TUM,100192,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100193.png,TUM,100193,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100194.png,TUM,100194,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100195.png,TUM,100195,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100196.png,TUM,100196,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100197.png,TUM,100197,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100198.png,TUM,100198,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100199.png,TUM,100199,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100200.png,TUM,100200,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100201.png,TUM,100201,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100202.png,TUM,100202,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100203.png,TUM,100203,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100204.png,TUM,100204,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100205.png,TUM,100205,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100206.png,TUM,100206,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100207.png,TUM,100207,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100208.png,TUM,100208,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100209.png,TUM,100209,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100210.png,TUM,100210,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100211.png,TUM,100211,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100212.png,TUM,100212,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100213.png,TUM,100213,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100214.png,TUM,100214,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100215.png,TUM,100215,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100216.png,TUM,100216,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100217.png,TUM,100217,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100218.png,TUM,100218,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100219.png,TUM,100219,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100220.png,TUM,100220,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100221.png,TUM,100221,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100222.png,TUM,100222,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100223.png,TUM,100223,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100224.png,TUM,100224,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100225.png,TUM,100225,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100226.png,TUM,100226,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100227.png,TUM,100227,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100228.png,TUM,100228,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100229.png,TUM,100229,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100230.png,TUM,100230,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100231.png,TUM,100231,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100232.png,TUM,100232,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100233.png,TUM,100233,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100234.png,TUM,100234,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100235.png,TUM,100235,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100236.png,TUM,100236,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100237.png,TUM,100237,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100238.png,TUM,100238,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100239.png,TUM,100239,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100240.png,TUM,100240,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100241.png,TUM,100241,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100242.png,TUM,100242,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100243.png,TUM,100243,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100244.png,TUM,100244,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100245.png,TUM,100245,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100246.png,TUM,100246,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100247.png,TUM,100247,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100248.png,TUM,100248,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100249.png,TUM,100249,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100250.png,TUM,100250,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100251.png,TUM,100251,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100252.png,TUM,100252,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100253.png,TUM,100253,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100254.png,TUM,100254,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100255.png,TUM,100255,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100256.png,TUM,100256,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100257.png,TUM,100257,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100258.png,TUM,100258,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100259.png,TUM,100259,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100260.png,TUM,100260,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100261.png,TUM,100261,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100262.png,TUM,100262,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100263.png,TUM,100263,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100264.png,TUM,100264,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100265.png,TUM,100265,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100266.png,TUM,100266,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100267.png,TUM,100267,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100268.png,TUM,100268,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100269.png,TUM,100269,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100270.png,TUM,100270,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100271.png,TUM,100271,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100272.png,TUM,100272,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100273.png,TUM,100273,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100274.png,TUM,100274,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100275.png,TUM,100275,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100276.png,TUM,100276,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100277.png,TUM,100277,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100278.png,TUM,100278,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100279.png,TUM,100279,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100280.png,TUM,100280,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100281.png,TUM,100281,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100282.png,TUM,100282,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100283.png,TUM,100283,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100284.png,TUM,100284,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100285.png,TUM,100285,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100286.png,TUM,100286,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100287.png,TUM,100287,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100288.png,TUM,100288,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100289.png,TUM,100289,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100290.png,TUM,100290,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100291.png,TUM,100291,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100292.png,TUM,100292,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100293.png,TUM,100293,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100294.png,TUM,100294,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100295.png,TUM,100295,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100296.png,TUM,100296,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100297.png,TUM,100297,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100298.png,TUM,100298,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/TUM/tum50_s03000_TUM_100299.png,TUM,100299,50,3000,full_tum50,an H&E stained histopathology image of colorectal adenocarcinoma epithelium,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100000.png,NORM,100000,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100001.png,NORM,100001,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100002.png,NORM,100002,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100003.png,NORM,100003,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100004.png,NORM,100004,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100005.png,NORM,100005,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100006.png,NORM,100006,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100007.png,NORM,100007,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100008.png,NORM,100008,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100009.png,NORM,100009,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100010.png,NORM,100010,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100011.png,NORM,100011,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100012.png,NORM,100012,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100013.png,NORM,100013,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100014.png,NORM,100014,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100015.png,NORM,100015,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100016.png,NORM,100016,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100017.png,NORM,100017,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100018.png,NORM,100018,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100019.png,NORM,100019,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100020.png,NORM,100020,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100021.png,NORM,100021,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100022.png,NORM,100022,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100023.png,NORM,100023,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100024.png,NORM,100024,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100025.png,NORM,100025,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100026.png,NORM,100026,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100027.png,NORM,100027,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100028.png,NORM,100028,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100029.png,NORM,100029,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100030.png,NORM,100030,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100031.png,NORM,100031,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100032.png,NORM,100032,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100033.png,NORM,100033,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100034.png,NORM,100034,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100035.png,NORM,100035,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100036.png,NORM,100036,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100037.png,NORM,100037,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100038.png,NORM,100038,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100039.png,NORM,100039,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100040.png,NORM,100040,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100041.png,NORM,100041,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100042.png,NORM,100042,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100043.png,NORM,100043,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100044.png,NORM,100044,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100045.png,NORM,100045,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100046.png,NORM,100046,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100047.png,NORM,100047,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100048.png,NORM,100048,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/NORM/tum50_s03000_NORM_100049.png,NORM,100049,50,3000,full_tum50,an H&E stained histopathology image of normal colon mucosa,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100000.png,STR,100000,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100001.png,STR,100001,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100002.png,STR,100002,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100003.png,STR,100003,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100004.png,STR,100004,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100005.png,STR,100005,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100006.png,STR,100006,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100007.png,STR,100007,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100008.png,STR,100008,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100009.png,STR,100009,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100010.png,STR,100010,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100011.png,STR,100011,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100012.png,STR,100012,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100013.png,STR,100013,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100014.png,STR,100014,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100015.png,STR,100015,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100016.png,STR,100016,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100017.png,STR,100017,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100018.png,STR,100018,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100019.png,STR,100019,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100020.png,STR,100020,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100021.png,STR,100021,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100022.png,STR,100022,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100023.png,STR,100023,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100024.png,STR,100024,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100025.png,STR,100025,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100026.png,STR,100026,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100027.png,STR,100027,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100028.png,STR,100028,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100029.png,STR,100029,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100030.png,STR,100030,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100031.png,STR,100031,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100032.png,STR,100032,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100033.png,STR,100033,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100034.png,STR,100034,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100035.png,STR,100035,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100036.png,STR,100036,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100037.png,STR,100037,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100038.png,STR,100038,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100039.png,STR,100039,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100040.png,STR,100040,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100041.png,STR,100041,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100042.png,STR,100042,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100043.png,STR,100043,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100044.png,STR,100044,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100045.png,STR,100045,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100046.png,STR,100046,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100047.png,STR,100047,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100048.png,STR,100048,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/STR/tum50_s03000_STR_100049.png,STR,100049,50,3000,full_tum50,an H&E stained histopathology image of cancer-associated stroma,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100000.png,LYM,100000,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100001.png,LYM,100001,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100002.png,LYM,100002,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100003.png,LYM,100003,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100004.png,LYM,100004,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100005.png,LYM,100005,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100006.png,LYM,100006,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100007.png,LYM,100007,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100008.png,LYM,100008,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100009.png,LYM,100009,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100010.png,LYM,100010,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100011.png,LYM,100011,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100012.png,LYM,100012,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100013.png,LYM,100013,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100014.png,LYM,100014,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100015.png,LYM,100015,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100016.png,LYM,100016,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100017.png,LYM,100017,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100018.png,LYM,100018,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100019.png,LYM,100019,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100020.png,LYM,100020,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100021.png,LYM,100021,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100022.png,LYM,100022,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100023.png,LYM,100023,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100024.png,LYM,100024,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100025.png,LYM,100025,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100026.png,LYM,100026,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100027.png,LYM,100027,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100028.png,LYM,100028,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100029.png,LYM,100029,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100030.png,LYM,100030,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100031.png,LYM,100031,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100032.png,LYM,100032,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100033.png,LYM,100033,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100034.png,LYM,100034,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100035.png,LYM,100035,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100036.png,LYM,100036,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100037.png,LYM,100037,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100038.png,LYM,100038,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100039.png,LYM,100039,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100040.png,LYM,100040,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100041.png,LYM,100041,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100042.png,LYM,100042,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100043.png,LYM,100043,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100044.png,LYM,100044,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100045.png,LYM,100045,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100046.png,LYM,100046,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100047.png,LYM,100047,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100048.png,LYM,100048,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
+generated/step_03000/LYM/tum50_s03000_LYM_100049.png,LYM,100049,50,3000,full_tum50,an H&E stained histopathology image of lymphocytes,30,5.0
